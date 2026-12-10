@@ -32,3 +32,26 @@ const myfunction = function() {
 }
 
 console.log(typeof myfunction);
+
+
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// STACK(primitive)    ,    HEAP(non primitive)
+
+let myName = "waqar"
+let nickName = myName
+nickName = "honey"
+console.log(myName);
+console.log(nickName);
+
+let userOne = {
+    email: "userone@gmail.com",
+    upi: "upi@ybl"
+}
+
+let userTwo = userOne
+
+userTwo.email = "usertwo@gmail.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
